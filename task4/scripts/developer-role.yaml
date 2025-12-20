@@ -1,7 +1,8 @@
 apiVersion: rbac.authorization.k8s.io/v1
 kind: Role
 metadata:
-  name: devops
+  name: developer
+  namespace: development
 rules:
   - apiGroups: [""]
     resources:
@@ -9,13 +10,11 @@ rules:
       - services
       - configmaps
     verbs: ["*"]
-
   - apiGroups: ["apps"]
     resources:
       - deployments
       - replicasets
     verbs: ["*"]
-
   - apiGroups: ["networking.k8s.io"]
     resources:
       - ingresses

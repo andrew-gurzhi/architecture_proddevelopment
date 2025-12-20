@@ -19,6 +19,12 @@
 # Задание 4. Настройка RBAC в кубернетес кластере
 ```markdown
 [список ролей и их описание](task4/Roles.md)
+Запускаются скрипты по порядку
+1 [Создание неймспейса](task4/scripts/1_create_namespace.sh)
+2 [Применение ролей](task4/scripts/2_apply_roles.sh)
+3 [Применение связок ролей](task4/scripts/3_apply_bindings.sh)
+3 [проверка ролей](task4/scripts/verify-permissions.sh)
+
 
 ```
 # Задание 5. Настройка политик безопасности
@@ -33,6 +39,8 @@ kubectl run admin-front-end-app --image=nginx --labels role=admin-front-end --ex
 kubectl run admin-back-end-api-app --image=nginx --labels role=admin-back-end-api --expose --port 80
 
 Команды для тестирования политик
+kubectl get pod back-end-api-app -o wide (результат ip-adress поды)
+kubectl get pod admin-back-end-api-app -o wide (результат ip-adress поды)
 kubectl run test-front --rm -it --image=alpine --labels role=front-end -- sh
-kubectl get pod front-end-app -o wide (результат ip-adress поды)
 wget -qO- "ip-adress поды" --timeout=2
+Доступ до бекенда должен быть, до админки бекенда отсутствовать как и положено

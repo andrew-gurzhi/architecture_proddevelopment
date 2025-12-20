@@ -1,5 +1,56 @@
+#  Deny All without rules
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: deny-all
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress
 ---
-# 1️⃣ front-end → back-end-api
+# back-end-api ← admin-front-end
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: backend-allow-from-frontend
+spec:
+  podSelector:
+    matchLabels:
+      role: back-end-api
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              role: front-end
+      ports:
+        - protocol: TCP
+          port: 80
+
+---
+#  admin-front-end → admin-back-end-api
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: admin-backend-allow-from-admin-frontend
+spec:
+  podSelector:
+    matchLabels:
+      role: admin-back-end-api
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              role: admin-front-end
+      ports:
+        - protocol: TCP
+          port: 80
+---
+#  front-end → back-end-api
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
@@ -19,27 +70,7 @@ spec:
         - protocol: TCP
           port: 80
 ---
-# 2️⃣ back-end-api → front-end
-apiVersion: networking.k8s.io/v1
-kind: NetworkPolicy
-metadata:
-  name: backend-to-frontend
-spec:
-  podSelector:
-    matchLabels:
-      role: back-end-api
-  policyTypes:
-    - Egress
-  egress:
-    - to:
-        - podSelector:
-            matchLabels:
-              role: front-end
-      ports:
-        - protocol: TCP
-          port: 80
----
-# 3️⃣ admin-front-end → admin-back-end-api
+#  admin-front-end → admin-back-end-api
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
@@ -55,26 +86,6 @@ spec:
         - podSelector:
             matchLabels:
               role: admin-back-end-api
-      ports:
-        - protocol: TCP
-          port: 80
----
-# 4️⃣ admin-back-end-api → admin-front-end
-apiVersion: networking.k8s.io/v1
-kind: NetworkPolicy
-metadata:
-  name: admin-back-to-front
-spec:
-  podSelector:
-    matchLabels:
-      role: admin-back-end-api
-  policyTypes:
-    - Egress
-  egress:
-    - to:
-        - podSelector:
-            matchLabels:
-              role: admin-front-end
       ports:
         - protocol: TCP
           port: 80
