@@ -1,0 +1,133 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Task1_Data_Security" id="0">
+    <mxGraphModel dx="1042" dy="674" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c0" value="Безопасность данных" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry x="770" y="40" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="Публичные данные" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="160" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="Внутренние данные" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="160" width="220" height="60" as="geomegit checkout -b new-branch-nametry" />
+        </mxCell>
+        <mxCell id="c3" value="Конфиденциальные данные" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="160" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Секретные данные" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="160" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="1" source="c0" target="c1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" source="c0" target="c2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="1" source="c0" target="c3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="1" source="c0" target="c4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="Сайт, маркетинговые материалы" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="250" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="Утечка — ЗНАЧИТЕЛЬНЫЙ&#xa;Потеря контроля над контентом" style="rounded=1;fontColor=#FFFF33;" parent="1" vertex="1">
+          <mxGeometry x="100" y="310" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="Искажение — ЗНАЧИТЕЛЬНЫЙ&#xa;Вводит клиентов в заблуждение" style="rounded=1;fontColor=#FFFF33;" parent="1" vertex="1">
+          <mxGeometry x="100" y="380" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="Обесценивание — ЗНАЧИТЕЛЬНЫЙ&#xa;Падение доверия" style="rounded=1;fontColor=#FFFF33;" parent="1" vertex="1">
+          <mxGeometry x="100" y="450" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ep1" parent="1" source="c1" target="p1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep2" style="fontColor=#FF0000;" parent="1" source="p1" target="p2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep3" style="fontColor=#FF0000;" parent="1" source="p1" target="p3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ep4" style="fontColor=#FF0000;" parent="1" source="p1" target="p4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="Регламенты, отчёты" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="250" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" value="Утечка — ЗНАЧИТЕЛЬНЫЙ&#xa;Раскрытие процессов компании" style="rounded=1;fontColor=#FFFF00;" parent="1" vertex="1">
+          <mxGeometry x="500" y="310" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" value="Потеря — ЗНАЧИТЕЛЬНЫЙ&#xa;Сбой операционной работы" style="rounded=1;fontColor=#FFFF00;" parent="1" vertex="1">
+          <mxGeometry x="500" y="380" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" value="Некачественные — ЗНАЧИТЕЛЬНЫЙ&#xa;Ошибки в решениях" style="rounded=1;fontColor=#FFFF00;" parent="1" vertex="1">
+          <mxGeometry x="500" y="450" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ei1" parent="1" source="c2" target="i1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei2" style="fontColor=#FFFF00;" parent="1" source="i1" target="i2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei3" style="fontColor=#FFFF00;" parent="1" source="i1" target="i3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ei4" style="fontColor=#FFFF00;" parent="1" source="i1" target="i4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="k1" value="Персональные данные клиентов" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="250" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="k2" value="Утечка — КРИТИЧЕСКИЙ&#xa;Штрафы, репутационный ущерб" style="rounded=1;fontColor=#FF3333;" parent="1" vertex="1">
+          <mxGeometry x="900" y="310" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="k3" value="Искажение — КРИТИЧЕСКИЙ&#xa;Юридические риски" style="rounded=1;fontColor=#FF3333;" parent="1" vertex="1">
+          <mxGeometry x="900" y="380" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="k4" value="Потеря — КРИТИЧЕСКИЙ&#xa;Нарушение обязательств" style="rounded=1;fontColor=#FF3333;" parent="1" vertex="1">
+          <mxGeometry x="900" y="450" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ek1" parent="1" source="c3" target="k1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ek2" style="fontColor=#FF3333;" parent="1" source="k1" target="k2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ek3" style="fontColor=#FF3333;" parent="1" source="k1" target="k3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ek4" style="fontColor=#FF3333;" parent="1" source="k1" target="k4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="Ключи, финансовые стратегии" style="rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="250" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="Утечка — КРИТИЧЕСКИЙ&#xa;Прямая угроза бизнесу" style="rounded=1;fontColor=light-dark(#000000,#FF0000);" parent="1" vertex="1">
+          <mxGeometry x="1320" y="310" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="Потеря — КРИТИЧЕСКИЙ&#xa;Невозможность восстановления" style="rounded=1;fontColor=#FF0000;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="380" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="Обесценивание — ЗНАЧИТЕЛЬНЫЙ&#xa;Потеря конкурентных преимуществ" style="rounded=1;fontColor=#FFFF33;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="450" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="es1" parent="1" source="c4" target="s1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2" parent="1" source="s1" target="s2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es3" parent="1" source="s1" target="s3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es4" parent="1" source="s1" target="s4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
